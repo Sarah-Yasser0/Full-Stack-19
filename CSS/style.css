@@ -1,0 +1,47 @@
+/*start navbar home section*/
+
+.nav-home{
+    background-color: #000;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-home a{
+    color: #ffffff;
+    margin-left: 25px;
+    margin-right: 20px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-family: monospace;
+    font-size: 18px;
+}
+
+
+/*end navbar home section*/
+
+
+
+/*start welcome home section*/
+
+
+.welcome-home{
+    height: 730px;
+    background:linear-gradient(rgba(0, 0, 0, 0.603) , rgba(255, 255, 255, 0.116)) , url(../img/pexels-olia-danilevich-8524940.jpg);
+    background-size: cover;
+}
+
+/*end welcome home section*/
+
+
+
+/*start courses home section*/
+
+
+.courses-home{
+    background:linear-gradient(rgba(255, 255, 255, 0.089) , rgba(0, 0, 0, 0.664)) , url(../img/back1.jpg);
+}
+
+
+/*end courses home section*/
